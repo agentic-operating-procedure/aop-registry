@@ -9,7 +9,7 @@
 | Landing wave | 4 |
 | Version | 0.2.1 |
 | Status | Stable |
-| Licence | MIT |
+| Licence | Apache-2.0 |
 
 ## What this repository owns
 
